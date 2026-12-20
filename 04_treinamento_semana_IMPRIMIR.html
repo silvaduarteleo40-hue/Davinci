@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Treinamento de 5 Dias — Reforma Tributária 2027 para Conectores</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 16mm 16mm 18mm 16mm;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+      color: #1a1a1a;
+      background: #f5f5f5;
+      line-height: 1.48;
+      font-size: 11pt;
+      margin: 0;
+      padding: 20px;
+    }
+
+    .container {
+      max-width: 210mm;
+      margin: 0 auto;
+      background: #ffffff;
+      padding: 18mm;
+      box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+    }
+
+    .print-bar {
+      max-width: 210mm;
+      margin: 0 auto 14px auto;
+      background: #1f2937;
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 6px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10pt;
+    }
+
+    .print-bar button {
+      background: #ffffff;
+      color: #1f2937;
+      border: none;
+      padding: 7px 14px;
+      border-radius: 4px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    h1 {
+      font-size: 20pt;
+      margin: 0 0 6px 0;
+      color: #111827;
+      letter-spacing: -0.3px;
+    }
+
+    .subtitle {
+      font-size: 11pt;
+      color: #4b5563;
+      margin: 0 0 14px 0;
+    }
+
+    .meta {
+      font-size: 9.5pt;
+      color: #374151;
+      border-top: 2px solid #111827;
+      border-bottom: 1px solid #d1d5db;
+      padding: 8px 0;
+      margin-bottom: 16px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    h2 {
+      font-size: 14pt;
+      color: #111827;
+      border-bottom: 2px solid #111827;
+      padding-bottom: 4px;
+      margin: 20px 0 10px 0;
+    }
+
+    h3 {
+      font-size: 11.5pt;
+      color: #1f2937;
+      margin: 14px 0 6px 0;
+    }
+
+    p {
+      margin: 0 0 8px 0;
+    }
+
+    ul, ol {
+      margin: 4px 0 10px 0;
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 5px;
+    }
+
+    .box {
+      border: 1px solid #9ca3af;
+      border-left: 4px solid #111827;
+      background: #f9fafb;
+      padding: 10px 12px;
+      margin: 10px 0 14px 0;
+      border-radius: 0 4px 4px 0;
+    }
+
+    .box-title {
+      font-weight: 700;
+      margin-bottom: 4px;
+      color: #111827;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 10px 0 14px 0;
+      font-size: 9.8pt;
+    }
+
+    th, td {
+      border: 1px solid #9ca3af;
+      padding: 6px 8px;
+      text-align: left;
+      vertical-align: top;
+    }
+
+    th {
+      background: #eef2f7;
+      font-weight: 700;
+      color: #111827;
+    }
+
+    .day-header {
+      background: #111827;
+      color: #ffffff;
+      padding: 8px 12px;
+      border-radius: 4px;
+      margin: 0 0 12px 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .day-header .tag {
+      font-size: 9pt;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      opacity: 0.9;
+    }
+
+    .day-header .title {
+      font-size: 13pt;
+      font-weight: 700;
+    }
+
+    .notes-area {
+      border: 1px dashed #6b7280;
+      padding: 10px 12px;
+      margin-top: 12px;
+      border-radius: 4px;
+    }
+
+    .notes-line {
+      border-bottom: 1px solid #d1d5db;
+      height: 22px;
+      margin-bottom: 4px;
+    }
+
+    .field-card {
+      border: 1.5px solid #374151;
+      border-radius: 6px;
+      padding: 12px 14px;
+      margin-bottom: 14px;
+      page-break-inside: avoid;
+    }
+
+    .field-row {
+      margin-bottom: 9px;
+      font-size: 10pt;
+    }
+
+    .field-line {
+      display: inline-block;
+      border-bottom: 1px solid #6b7280;
+      width: 66%;
+      height: 14px;
+      vertical-align: bottom;
+    }
+
+    .page-break {
+      page-break-before: always;
+      break-before: page;
+    }
+
+    .check {
+      display: inline-block;
+      width: 12px;
+      height: 12px;
+      border: 1.5px solid #111827;
+      margin-right: 5px;
+      vertical-align: middle;
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+        font-size: 10.3pt;
+      }
+
+      .print-bar {
+        display: none;
+      }
+
+      .container {
+        box-shadow: none;
+        padding: 0;
+        max-width: 100%;
+      }
+
+      .day-header {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      th {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+
+      .box {
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="print-bar">
+    <span><strong>Pronto para impressão (A4):</strong> pressione Ctrl + P ou clique no botão ao lado.</span>
+    <button onclick="window.print()">Imprimir / Salvar PDF</button>
+  </div>
+
+  <div class="container">
+
+    <!-- PAGINA 1: CAPA, BUSSOLA E GLOSSARIO -->
+    <h1>Treinamento de 5 Dias — Reforma Tributária 2027</h1>
+    <p class="subtitle">Guia prático para Conectores &amp; Arquitetos de Soluções: como conversar com empresários (Seguros, SST/NR-1, Serviços B2B e Contadores) e enxergar oportunidades reais de software.</p>
+
+    <div class="meta">
+      <span><strong>Ritmo sugerido:</strong> 15 a 20 min por dia (Segunda a Sexta)</span>
+      <span><strong>Base legal:</strong> EC 132/2023 • LC 214/2025 • LC 227/2026</span>
+      <span><strong>Dezembro / 2026</strong></span>
+    </div>
+
+    <div class="box">
+      <div class="box-title">Sua Bússola Pessoal (Leia antes de sair para as conversas)</div>
+      <ul>
+        <li><strong>Seu papel real:</strong> Você não precisa ser contador nem programador isolado. Sua força está em ser o <strong>Conector / Arquiteto</strong> — ouvir dores reais, enxergar pontes e usar a IA como bancada técnica junto com quem tem o chão do negócio e o rigor legal.</li>
+        <li><strong>Regra da confiança:</strong> Transparência vence pose. Diga sempre: <em>"Eu não sou contador — meu papel é construir a ferramenta que organiza os dados e entrega a prova matemática para o seu contador auditar."</em></li>
+        <li><strong>Teste do "Sem IA":</strong> Antes de falar de tecnologia ou MCP, descubra qual resultado concreto faria o empresário ou o contador pagar todo mês mesmo se a palavra "IA" não existisse.</li>
+      </ul>
+    </div>
+
+    <h2>Glossário de Bolso (Zero Juridiquês)</h2>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">Termo</th>
+          <th>O que significa na prática</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>CBS</strong></td>
+          <td>Novo imposto federal do IVA Dual. Substitui <strong>PIS e Cofins</strong> e entra valendo de verdade em <strong>1º/01/2027</strong> (referência ~10,4%).</td>
+        </tr>
+        <tr>
+          <td><strong>IBS</strong></td>
+          <td>Novo imposto estadual/municipal. Substitui <strong>ICMS e ISS</strong> gradualmente até 2033 (começa simbólico em 0,1% em 2027).</td>
+        </tr>
+        <tr>
+          <td><strong>IOF-Seguros</strong></td>
+          <td>Imposto antigo sobre seguros que <strong>deixa de existir em 2027</strong>.</td>
+        </tr>
+        <tr>
+          <td><strong>DeRE</strong></td>
+          <td><em>Declaração de Regimes Específicos</em> — obrigação usada por <strong>seguradoras</strong> e bancos (não usam nota comum por apólice).</td>
+        </tr>
+        <tr>
+          <td><strong>NFS-e Padrão Nacional</strong></td>
+          <td>Novo leiaute de nota de serviço com campos de IBS/CBS. Cidades como Araras mantiveram o <strong>SIGISS Web</strong> adaptado; empresas do Simples também observam o <strong>Emissor Nacional</strong>.</td>
+        </tr>
+        <tr>
+          <td><strong>Crédito Financeiro</strong></td>
+          <td>No B2B, o imposto pago na compra de um serviço vira <strong>crédito</strong> para a empresa cliente — desde que a nota esteja correta e o imposto recolhido.</td>
+        </tr>
+        <tr>
+          <td><strong>Simples Híbrido</strong></td>
+          <td>Modalidade de 2027 onde a PME mantém o Simples (IRPJ/CSLL/CPP no DAS), mas recolhe <strong>IBS/CBS por fora</strong> para dar crédito cheio aos clientes B2B.</td>
+        </tr>
+        <tr>
+          <td><strong>Split Payment</strong></td>
+          <td>Separação automática do imposto na hora do pagamento (Pix/boleto/cartão). Começa <strong>opcional no B2B em 2027</strong>.</td>
+        </tr>
+        <tr>
+          <td><strong>MCP</strong></td>
+          <td><em>Model Context Protocol</em> — o "USB-C da IA". Conecta um agente a ferramentas de código exato (cálculo, leitura de extratos, cruzamento) sem a IA chutar números.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- PAGINA 2: DIA 1 -->
+    <div class="page-break"></div>
+    <div class="day-header">
+      <div>
+        <div class="tag">Dia 1 • Segunda-feira</div>
+        <div class="title">O Tabuleiro de 2027 em 15 Minutos</div>
+      </div>
+      <div class="tag">Meta: Visão Clara</div>
+    </div>
+
+    <h3>O que muda na prática em 1º de janeiro de 2027</h3>
+    <ol>
+      <li><strong>Acaba o ensaio (2026) e começa o jogo real (2027):</strong> PIS, Cofins e IOF-Seguros saem de cena; a <strong>CBS</strong> passa a ser cobrada integralmente, junto com 0,1% de IBS.</li>
+      <li><strong>O imposto sai "das sombras":</strong> Antes, o imposto ficava escondido "por dentro" do preço. No IVA Dual, ele fica explícito "por fora" e vira <strong>crédito financeiro</strong> para o cliente empresa (B2B).</li>
+      <li><strong>A cobrança sobe na cadeia:</strong> Como o cliente B2B só aproveita o crédito se a nota estiver certa e o imposto for recolhido, empresas grandes e seguradoras passaram a <strong>travar pagamentos quando há erro fiscal</strong>.</li>
+      <li><strong>Choque silencioso no fluxo de caixa:</strong> Com o <em>Split Payment</em> iniciando de forma facultativa no B2B em 2027, o imposto já fica retido na liquidação financeira. Quem usava o dinheiro do imposto como "capital de giro" até o vencimento da guia vai precisar se reorganizar.</li>
+    </ol>
+
+    <div class="box">
+      <div class="box-title">Efeito de 2ª e 3ª Ordem (O que quase ninguém percebe)</div>
+      <p>Com Emissor Nacional, Apuração Assistida e Split Payment, o próprio governo está engolindo o trabalho braçal da contabilidade antiga (digitar guia). Em 2027, o <strong>contador tradicional</strong> está sob pressão para virar consultor estratégico — e morre de medo de errar ou perder clientes por falta de braço. Quem ajudar o contador a enxergar a carteira inteira sem erro ganha um multiplicador poderoso.</p>
+    </div>
+
+    <div class="notes-area">
+      <strong>Exercício do Dia 1 — Anote à mão:</strong>
+      <p style="font-size:9.5pt; color:#4b5563;">Liste 3 a 5 amigos empresários (além do de seguros e do NR-1) que vendem serviços ou produtos para outras empresas (B2B) e que vale a pena tomar um café esta semana:</p>
+      <div class="notes-line"></div>
+      <div class="notes-line"></div>
+      <div class="notes-line"></div>
+      <div class="notes-line"></div>
+    </div>
+
+    <!-- PAGINA 3: DIA 2 -->
+    <div class="page-break"></div>
+    <div class="day-header">
+      <div>
+        <div class="tag">Dia 2 • Terça-feira</div>
+        <div class="title">Raio-X dos 2 Nichos: Seguros vs. SST / NR-1 (B2B)</div>
+      </div>
+      <div class="tag">Meta: Dominar o Terreno</div>
+    </div>
+
+    <h3>Nicho A — Corretoras de Seguros (ex.: JP Seguros, Araras/SP)</h3>
+    <ul>
+      <li><strong>Seguradora ≠ Corretora:</strong> Seguradoras ficam no Regime Específico (<strong>DeRE</strong>). Corretoras são prestadoras de serviço de intermediação (<strong>NFS-e</strong>).</li>
+      <li><strong>Trava de comissão ("Emitiu, validou, recebeu"):</strong> Grandes seguradoras (Porto, Tokio, HDI, Bradesco) condicionam a liberação da comissão à emissão e validação prévia da NFS-e com os novos campos.</li>
+      <li><strong>Nota individual vs. agrupada:</strong> Clientes PJ (regime regular) tendem a demandar nota individual para crédito; carteiras PF/MEI/Simples podem usar nota agrupada, variando por seguradora.</li>
+      <li><strong>Dor central:</strong> Lidar com 10 a 20 seguradoras (cada uma com portal e regra próprios), conciliar extratos com parcelas e estornos, e evitar que diferenças de centavos travem o caixa.</li>
+    </ul>
+
+    <h3>Nicho B — Serviços B2B, Consultorias, Engenharia e SST / NR-1 (seu outro amigo)</h3>
+    <ul>
+      <li><strong>Reduções de alíquota na LC 214/2025:</strong>
+        <ul>
+          <li><strong>Engenharia e profissões regulamentadas (art. 127):</strong> redução de <strong>30%</strong> na alíquota padrão de IBS/CBS (com regras societárias rigorosas — sócios habilitados atuando na atividade-fim).</li>
+          <li><strong>Medicina e serviços de saúde:</strong> redução de <strong>60%</strong> na alíquota de IBS/CBS.</li>
+        </ul>
+      </li>
+      <li><strong>A zona cinzenta do SST / NR-1:</strong> Uma empresa ligada a NR-1 pode misturar saúde ocupacional/exames (60%), engenharia de segurança/laudos (30%) e consultoria/treinamentos corporativos (regra geral). Classificar errado na nota faz pagar imposto a mais ou sofrer glosa do cliente.</li>
+      <li><strong>O dilema do Simples Híbrido:</strong> Se esse amigo atende indústrias ou empresas médias/grandes (Lucro Real), esses clientes vão cobrar <strong>crédito cheio de CBS</strong>. Ficar no Simples tradicional gera menos crédito e pode fazê-lo perder contratos — exigindo simular o <strong>Simples Híbrido</strong> com o contador.</li>
+    </ul>
+
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 22%;">Dimensão</th>
+          <th style="width: 39%;">Corretora de Seguros</th>
+          <th style="width: 39%;">Empresa B2B / SST (NR-1)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Dor mais visível</strong></td>
+          <td>Comissão bloqueada sem NFS-e validada em vários portais</td>
+          <td>Pressão de clientes B2B por crédito + dúvida de alíquota (30% vs. 60% vs. geral)</td>
+        </tr>
+        <tr>
+          <td><strong>Risco oculto</strong></td>
+          <td>Dinheiro travado/esquecido entre extratos, Agger e notas</td>
+          <td>Perder contratos B2B ou margem sem simular Simples Híbrido</td>
+        </tr>
+        <tr>
+          <td><strong>Oportunidade</strong></td>
+          <td>Auditor de comissões travadas + ponte para contador</td>
+          <td>Integrar gestão de contratos/serviços NR-1 com alertas fiscais/faturamento</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- PAGINA 4: DIA 3 -->
+    <div class="page-break"></div>
+    <div class="day-header">
+      <div>
+        <div class="tag">Dia 3 • Quarta-feira</div>
+        <div class="title">A Arte da Conversa de Descoberta (70% Ouvir)</div>
+      </div>
+      <div class="tag">Meta: Roteiros Prontos</div>
+    </div>
+
+    <div class="box">
+      <div class="box-title">Postura do Conector em cada café (15–20 min)</div>
+      <p><strong>Não venda nada.</strong> Seu objetivo é sair da conversa com a resposta real do <em>"Teste do Sem IA"</em> nas palavras exatas do seu amigo. Deixe-o contar onde dói e peça para ver 1 documento real (tampando nomes/valores sensíveis).</p>
+    </div>
+
+    <h3>Roteiro 1 — Conversa com o Amigo de Seguros (JP Seguros)</h3>
+    <ol>
+      <li><em>"De cabeça, você tem 100% de certeza de que nenhuma seguradora deixou comissão parada ou com estorno errado nos últimos 90 dias?"</em></li>
+      <li><em>"O Agger que vocês usam resolve tudo de ponta a ponta (emite, sobe nos portais e avisa nota rejeitada), ou sobra trabalho manual no meio?"</em></li>
+      <li><em>"Para 2027, qual o seu maior medo prático: o volume de notas, divergência de centavos ou acompanhar 10 portais diferentes?"</em></li>
+      <li><em>"Como está o papo com o seu contador sobre 2027 — e ele atende outras corretoras de seguros além da JP?"</em></li>
+      <li><em>"Se eu montar um protótipo somente leitura com 1 mês de extratos antigos, você topa 15 minutos comigo e com o seu contador para ele validar?"</em></li>
+    </ol>
+
+    <h3>Roteiro 2 — Conversa com o Amigo do App NR-1 (e outros Amigos B2B)</h3>
+    <ol>
+      <li><em>"Como está o enquadramento fiscal da sua empresa hoje (Simples, Presumido ou Real)? Seu contador já simulou o efeito da CBS em 2027 nos seus preços e margens?"</em></li>
+      <li><em>"Algum cliente grande seu (B2B) já cobrou crédito cheio de imposto ou mencionou a diferença entre você estar no Simples tradicional vs. Simples Híbrido?"</em></li>
+      <li><em>"No seu ramo (NR-1 / SST / serviços técnicos), vocês já separaram certinho na nota o que tem redução de 30% (engenharia/regulamentado), 60% (saúde) ou alíquota cheia?"</em></li>
+      <li><em>"Se os seus clientes maiores aderirem ao Split Payment (retendo imposto direto no pagamento), isso aperta o seu capital de giro?"</em></li>
+      <li><em>"Olhando para a rotina do seu escritório hoje, qual parte fiscal/financeira rouba mais tempo ou dá mais medo de errar — e o seu contador está te ajudando nisso?"</em></li>
+    </ol>
+
+    <div class="notes-area">
+      <strong>Anote aqui 1 pergunta extra sua que faz sentido para o amigo do NR-1:</strong>
+      <div class="notes-line"></div>
+      <div class="notes-line"></div>
+    </div>
+
+    <!-- PAGINA 5: DIA 4 -->
+    <div class="page-break"></div>
+    <div class="day-header">
+      <div>
+        <div class="tag">Dia 4 • Quinta-feira</div>
+        <div class="title">Pensando como Arquiteto: MVP Blindado &amp; MCP</div>
+      </div>
+      <div class="tag">Meta: Não Cair em Armadilhas</div>
+    </div>
+
+    <h3>A arquitetura inteligente (para quem aprende por observação)</h3>
+    <p>Pense no sistema em <strong>duas camadas separadas</strong> — como um carro onde o motor fica fechado no capô e o motorista vê apenas o painel:</p>
+    <ul>
+      <li><strong>Debaixo do capô (Servidor MCP determinístico):</strong> funções exatas em código que leem planilhas/CSVs/XMLs, cruzam centavos, conferem códigos fiscais e identificam dinheiro travado. <strong>Quem faz conta é o código — a IA nunca chuta número.</strong></li>
+      <li><strong>Na frente (para o cliente e contador):</strong> ninguém precisa ouvir a palavra "MCP". Eles veem um <strong>Semáforo de 1 tela</strong> (Verde: tudo certo • Amarelo: pendente • Vermelho: dinheiro travado / erro fiscal) ou um resumo semanal limpo.</li>
+    </ul>
+
+    <h3>Os 4 Furos do Pré-Mortem e como Blindar desde o Dia 1</h3>
+    <table>
+      <thead>
+        <tr>
+          <th style="width: 24%;">Furo (Como falharia)</th>
+          <th style="width: 36%;">Por que acontece</th>
+          <th style="width: 40%;">Sua Blindagem</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>1. O gigante acorda</strong></td>
+          <td>ERPs (Agger/outros) embutem emissor de NFS-e 2027 no plano atual.</td>
+          <td>Não competir como "emissor". Focar em <strong>auditoria de dinheiro travado</strong> e <strong>visão multi-clientes para contadores</strong>.</td>
+        </tr>
+        <tr>
+          <td><strong>2. Portais fechados quebram</strong></td>
+          <td>Robôs em 15 portais de seguradoras quebram toda semana (CAPTCHA, 2FA, layout).</td>
+          <td><strong>Zero scraping no MVP.</strong> Ler arquivos oficiais que a empresa já tem (exportação do ERP, extratos e XMLs).</td>
+        </tr>
+        <tr>
+          <td><strong>3. Medo de IA + LGPD + A1</strong></td>
+          <td>Ninguém quer entregar certificado digital A1 ou arriscar multa da Receita por IA.</td>
+          <td>Nascer como <strong>Auditor Somente-Leitura</strong> (sem A1, trilha de prova linha a linha, dados pessoais mascarados).</td>
+        </tr>
+        <tr>
+          <td><strong>4. Atrito do termo "MCP"</strong></td>
+          <td>Contador tradicional usa Windows, Excel e WhatsApp — não configura servidor MCP.</td>
+          <td>MCP é sua infraestrutura nos bastidores; na frente, entregar <strong>painel de 1 tela ou PDF semanal</strong>.</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <div class="box">
+      <div class="box-title">Regra de Ouro do Piloto de Bancada</div>
+      <p>Nunca construa um sistema gigante antes de validar a dor. Um <strong>protótipo de bancada de 15 dias</strong> (somente leitura, testado em 1 mês de arquivos antigos) custa quase zero, prova o valor na prática e te mostra se o nicho realmente paga.</p>
+    </div>
+
+    <!-- PAGINA 6: DIA 5 + FICHAS DE CAMPO -->
+    <div class="page-break"></div>
+    <div class="day-header">
+      <div>
+        <div class="tag">Dia 5 • Sexta-feira</div>
+        <div class="title">Matriz de Decisão &amp; Fichas de Campo</div>
+      </div>
+      <div class="tag">Meta: Escolher o 1º Alvo</div>
+    </div>
+
+    <p>Depois das conversas da semana, compare os nichos (Seguros vs. NR-1/SST vs. outros amigos) dando nota de <strong>1 a 5</strong> em cada critério: <strong>(A)</strong> Dor sangrando agora • <strong>(B)</strong> Acontece todo mês • <strong>(C)</strong> Retorno claro no bolso • <strong>(D)</strong> Acesso ao contador. O nicho com maior soma vence o 1º piloto!</p>
+
+    <div class="field-card">
+      <div class="field-row"><strong>FICHA #1 — Amigo / Empresa / Nicho:</strong> <span class="field-line" style="width:55%;"></span></div>
+      <div class="field-row">
+        <strong>Regime atual:</strong> &nbsp;
+        <span class="check"></span>Simples &nbsp;&nbsp;
+        <span class="check"></span>Lucro Presumido &nbsp;&nbsp;
+        <span class="check"></span>Lucro Real &nbsp;&nbsp;
+        <span class="check"></span>Não soube dizer
+      </div>
+      <div class="field-row"><strong>Sistema atual (ERP/planilha):</strong> <span class="field-line" style="width:62%;"></span></div>
+      <div class="field-row"><strong>Maior dor (nas palavras exatas dele):</strong></div>
+      <div class="notes-line"></div>
+      <div class="notes-line"></div>
+      <div class="field-row"><strong>O que o contador já falou sobre 2027 (e se atende mais empresas do nicho):</strong></div>
+      <div class="notes-line"></div>
+      <div class="field-row">
+        <strong>Notas (1–5):</strong> &nbsp;
+        (A) Dor: ___ &nbsp;|&nbsp; (B) Frequência: ___ &nbsp;|&nbsp; (C) Bolso: ___ &nbsp;|&nbsp; (D) Contador: ___ &nbsp;|&nbsp; <strong>TOTAL: ___ / 20</strong>
+      </div>
+      <div class="field-row" style="margin-bottom:0;"><strong>Próximo passo combinado:</strong> <span class="field-line" style="width:66%;"></span></div>
+    </div>
+
+    <div class="field-card">
+      <div class="field-row"><strong>FICHA #2 — Amigo / Empresa / Nicho:</strong> <span class="field-line" style="width:55%;"></span></div>
+      <div class="field-row">
+        <strong>Regime atual:</strong> &nbsp;
+        <span class="check"></span>Simples &nbsp;&nbsp;
+        <span class="check"></span>Lucro Presumido &nbsp;&nbsp;
+        <span class="check"></span>Lucro Real &nbsp;&nbsp;
+        <span class="check"></span>Não soube dizer
+      </div>
+      <div class="field-row"><strong>Sistema atual (ERP/planilha):</strong> <span class="field-line" style="width:62%;"></span></div>
+      <div class="field-row"><strong>Maior dor (nas palavras exatas dele):</strong></div>
+      <div class="notes-line"></div>
+      <div class="notes-line"></div>
+      <div class="field-row"><strong>O que o contador já falou sobre 2027 (e se atende mais empresas do nicho):</strong></div>
+      <div class="notes-line"></div>
+      <div class="field-row">
+        <strong>Notas (1–5):</strong> &nbsp;
+        (A) Dor: ___ &nbsp;|&nbsp; (B) Frequência: ___ &nbsp;|&nbsp; (C) Bolso: ___ &nbsp;|&nbsp; (D) Contador: ___ &nbsp;|&nbsp; <strong>TOTAL: ___ / 20</strong>
+      </div>
+      <div class="field-row" style="margin-bottom:0;"><strong>Próximo passo combinado:</strong> <span class="field-line" style="width:66%;"></span></div>
+    </div>
+
+    <div class="field-card">
+      <div class="field-row"><strong>FICHA #3 — Amigo / Empresa / Nicho:</strong> <span class="field-line" style="width:55%;"></span></div>
+      <div class="field-row">
+        <strong>Regime atual:</strong> &nbsp;
+        <span class="check"></span>Simples &nbsp;&nbsp;
+        <span class="check"></span>Lucro Presumido &nbsp;&nbsp;
+        <span class="check"></span>Lucro Real &nbsp;&nbsp;
+        <span class="check"></span>Não soube dizer
+      </div>
+      <div class="field-row"><strong>Sistema atual (ERP/planilha):</strong> <span class="field-line" style="width:62%;"></span></div>
+      <div class="field-row"><strong>Maior dor (nas palavras exatas dele):</strong></div>
+      <div class="notes-line"></div>
+      <div class="notes-line"></div>
+      <div class="field-row"><strong>O que o contador já falou sobre 2027 (e se atende mais empresas do nicho):</strong></div>
+      <div class="notes-line"></div>
+      <div class="field-row">
+        <strong>Notas (1–5):</strong> &nbsp;
+        (A) Dor: ___ &nbsp;|&nbsp; (B) Frequência: ___ &nbsp;|&nbsp; (C) Bolso: ___ &nbsp;|&nbsp; (D) Contador: ___ &nbsp;|&nbsp; <strong>TOTAL: ___ / 20</strong>
+      </div>
+      <div class="field-row" style="margin-bottom:0;"><strong>Próximo passo combinado:</strong> <span class="field-line" style="width:66%;"></span></div>
+    </div>
+
+  </div>
+</body>
+</html>
